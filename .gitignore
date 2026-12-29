@@ -1,0 +1,19 @@
+# Vivado & Vitis HLS Build / Temporary Artifacts
+*.runs/
+*.sim/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.gen/
+*.srcs/
+*.xpr
+*.jou
+*.log
+*.str
+*.wdb
+*.vcd
+.Xil/
+vivado_proj/
+__pycache__/
+*.pyc
+.DS_Store

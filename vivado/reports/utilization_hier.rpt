@@ -1,0 +1,68 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (lin64) Build 6511674 Tue Jun 16 11:01:26 MDT 2026
+| Date         : Mon Dec 28 22:57:45 2026
+| Host         : sntlab running 64-bit Ubuntu 22.04.5 LTS
+| Command      : report_utilization -hierarchical -file /home/sntlab/.gemini/antigravity/scratch/kv260_test/reports/utilization_hier.rpt
+| Design       : test
+| Device       : xck26-sfvc784-2LV-c
+| Speed File   : -2LV
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-------------------------------------------------------------------+------------------------------------------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+|                              Instance                             |                                       Module                                       | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs  | RAMB36 | RAMB18 | URAM | DSP Blocks |
++-------------------------------------------------------------------+------------------------------------------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+| test                                                              |                                                                              (top) |      24023 |      23748 |     270 |    5 | 24214 |      0 |      0 |    0 |          0 |
+|   (test)                                                          |                                                                              (top) |          2 |          2 |       0 |    0 |   336 |      0 |      0 |    0 |          0 |
+|   grp_aesGcmEncrypt_128u_s_fu_56                                  |                                                          test_aesGcmEncrypt_128u_s |      23203 |      22928 |     270 |    5 | 21921 |      0 |      0 |    0 |          0 |
+|     (grp_aesGcmEncrypt_128u_s_fu_56)                              |                                                          test_aesGcmEncrypt_128u_s |       5249 |       5249 |       0 |    0 |     1 |      0 |      0 |    0 |          0 |
+|     E_K_Y0_strm_U                                                 |                                                               test_fifo_w128_d32_D |         99 |         23 |      76 |    0 |   153 |      0 |      0 |    0 |          0 |
+|       U_test_fifo_w128_d32_D_ram                                  |                                                        test_fifo_w128_d32_D_ram_14 |         77 |          1 |      76 |    0 |   128 |      0 |      0 |    0 |          0 |
+|     H_strm_U                                                      |                                                             test_fifo_w128_d32_D_7 |         99 |         23 |      76 |    0 |   153 |      0 |      0 |    0 |          0 |
+|       U_test_fifo_w128_d32_D_ram                                  |                                                        test_fifo_w128_d32_D_ram_13 |         77 |          1 |      76 |    0 |   128 |      0 |      0 |    0 |          0 |
+|     aesGctrEncrypt_128u_U0                                        |                                                         test_aesGctrEncrypt_128u_s |       2579 |       2574 |       0 |    5 |  3911 |      0 |      0 |    0 |          0 |
+|       (aesGctrEncrypt_128u_U0)                                    |                                                         test_aesGctrEncrypt_128u_s |         15 |         15 |       0 |    0 |  1984 |      0 |      0 |    0 |          0 |
+|       grp_aesGctrEncrypt_128u_Pipeline_LOOP_GEN_CIPHER_fu_223     |                                  test_aesGctrEncrypt_128u_Pipeline_LOOP_GEN_CIPHER |       2253 |       2248 |       0 |    5 |  1619 |      0 |      0 |    0 |          0 |
+|         (grp_aesGctrEncrypt_128u_Pipeline_LOOP_GEN_CIPHER_fu_223) |                                  test_aesGctrEncrypt_128u_Pipeline_LOOP_GEN_CIPHER |        150 |        145 |       0 |    5 |   337 |      0 |      0 |    0 |          0 |
+|         cipher_0_ssbox4_U                                         | test_aesGctrEncrypt_128u_Pipeline_LOOP_GEN_CIPHER_cipher_0_ssbox4_ROM_NP_LUTRAM_1R |       2089 |       2089 |       0 |    0 |  1280 |      0 |      0 |    0 |          0 |
+|       grp_updateKey_fu_202                                        |                                                                     test_updateKey |        311 |        311 |       0 |    0 |   308 |      0 |      0 |    0 |          0 |
+|         (grp_updateKey_fu_202)                                    |                                                                     test_updateKey |         16 |         16 |       0 |    0 |   266 |      0 |      0 |    0 |          0 |
+|         cipher_0_ssbox_U                                          |                                     test_updateKey_cipher_0_ssbox_ROM_NP_LUTRAM_1R |        149 |        149 |       0 |    0 |    32 |      0 |      0 |    0 |          0 |
+|         flow_control_loop_pipe_sequential_init_U                  |                                     test_flow_control_loop_pipe_sequential_init_11 |        118 |        118 |       0 |    0 |     2 |      0 |      0 |    0 |          0 |
+|     ciphertext_length_strm_U                                      |                                                                test_fifo_w64_d32_D |         64 |         24 |      40 |    0 |    89 |      0 |      0 |    0 |          0 |
+|       U_test_fifo_w64_d32_D_ram                                   |                                                            test_fifo_w64_d32_D_ram |         41 |          1 |      40 |    0 |    64 |      0 |      0 |    0 |          0 |
+|     ciphertext_strm_U                                             |                                                             test_fifo_w128_d32_D_8 |        100 |         24 |      76 |    0 |   153 |      0 |      0 |    0 |          0 |
+|       U_test_fifo_w128_d32_D_ram                                  |                                                           test_fifo_w128_d32_D_ram |         78 |          2 |      76 |    0 |   128 |      0 |      0 |    0 |          0 |
+|     genGMAC_U0                                                    |                                                                       test_genGMAC |      14980 |      14980 |       0 |    0 | 17431 |      0 |      0 |    0 |          0 |
+|       (genGMAC_U0)                                                |                                                                       test_genGMAC |         38 |         38 |       0 |    0 | 17043 |      0 |      0 |    0 |          0 |
+|       grp_GF128_mult_fu_982                                       |                                                                    test_GF128_mult |       8832 |       8832 |       0 |    0 |     0 |      0 |      0 |    0 |          0 |
+|       grp_GF128_prepare_fu_712                                    |                                                                 test_GF128_prepare |       4788 |       4788 |       0 |    0 |    10 |      0 |      0 |    0 |          0 |
+|         (grp_GF128_prepare_fu_712)                                |                                                                 test_GF128_prepare |       4691 |       4691 |       0 |    0 |     8 |      0 |      0 |    0 |          0 |
+|         flow_control_loop_pipe_sequential_init_U                  |                                     test_flow_control_loop_pipe_sequential_init_10 |         97 |         97 |       0 |    0 |     2 |      0 |      0 |    0 |          0 |
+|       grp_genGMAC_Pipeline_LOOP_FIRST_HALF_fu_846                 |                                              test_genGMAC_Pipeline_LOOP_FIRST_HALF |        667 |        667 |       0 |    0 |   189 |      0 |      0 |    0 |          0 |
+|         (grp_genGMAC_Pipeline_LOOP_FIRST_HALF_fu_846)             |                                              test_genGMAC_Pipeline_LOOP_FIRST_HALF |        644 |        644 |       0 |    0 |   187 |      0 |      0 |    0 |          0 |
+|       grp_genGMAC_Pipeline_LOOP_SECOND_HALF_fu_1117               |                                             test_genGMAC_Pipeline_LOOP_SECOND_HALF |        655 |        655 |       0 |    0 |   189 |      0 |      0 |    0 |          0 |
+|         (grp_genGMAC_Pipeline_LOOP_SECOND_HALF_fu_1117)           |                                             test_genGMAC_Pipeline_LOOP_SECOND_HALF |        502 |        502 |       0 |    0 |   187 |      0 |      0 |    0 |          0 |
+|         flow_control_loop_pipe_sequential_init_U                  |                                        test_flow_control_loop_pipe_sequential_init |        153 |        153 |       0 |    0 |     2 |      0 |      0 |    0 |          0 |
+|   regslice_both_AAD_U                                             |                                                                 test_regslice_both |        135 |        135 |       0 |    0 |   261 |      0 |      0 |    0 |          0 |
+|   regslice_both_AAD_length_U                                      |                                                 test_regslice_both__parameterized1 |         70 |         70 |       0 |    0 |   133 |      0 |      0 |    0 |          0 |
+|   regslice_both_IV_U                                              |                                                 test_regslice_both__parameterized0 |        102 |        102 |       0 |    0 |   197 |      0 |      0 |    0 |          0 |
+|   regslice_both_cipherkey_U                                       |                                                               test_regslice_both_0 |        134 |        134 |       0 |    0 |   261 |      0 |      0 |    0 |          0 |
+|   regslice_both_ciphertext_U                                      |                                                               test_regslice_both_1 |          8 |          8 |       0 |    0 |   261 |      0 |      0 |    0 |          0 |
+|   regslice_both_ciphertext_length_U                               |                                               test_regslice_both__parameterized1_2 |         71 |         71 |       0 |    0 |   133 |      0 |      0 |    0 |          0 |
+|   regslice_both_plaintext_U                                       |                                                               test_regslice_both_4 |        135 |        135 |       0 |    0 |   261 |      0 |      0 |    0 |          0 |
+|   regslice_both_plaintext_length_U                                |                                               test_regslice_both__parameterized1_5 |        104 |        104 |       0 |    0 |   133 |      0 |      0 |    0 |          0 |
+|   regslice_both_tag_U                                             |                                                               test_regslice_both_6 |          6 |          6 |       0 |    0 |   261 |      0 |      0 |    0 |          0 |
++-------------------------------------------------------------------+------------------------------------------------------------------------------------+------------+------------+---------+------+-------+--------+--------+------+------------+
+
+
